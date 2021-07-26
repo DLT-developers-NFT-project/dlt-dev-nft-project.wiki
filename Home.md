@@ -30,6 +30,7 @@ Here you can find a list of the labels we are using and their description.
 |frontend|qwerty|qwerty|qwerty|
 |backend|qwerty|qwerty|qwerty|
 |smartContract|qwerty|qwerty|qwerty|
+|planing|The issue is related to organisational things|qwerty|qwerty|
 
 
 ## Issues Templates
