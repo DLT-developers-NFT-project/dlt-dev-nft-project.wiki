@@ -9,8 +9,6 @@ We can divide documentation in pre-development-documentation, on-development-doc
 
 ## Basic To-Do´s for Documentation
 
-
-
 - Naming conventions: use self-explainatory names for your functions and variables, so people can actually read your code
 - Functions: use typedoc comments on top of all your functions, to explain how they work
 - Components: use typedoc comments on top of all your components, to explain what they do

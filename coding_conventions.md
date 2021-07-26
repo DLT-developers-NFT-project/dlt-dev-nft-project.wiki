@@ -15,4 +15,6 @@ how you connect words that you need to put together
 - camelCase for variables (TypeScript/ Solidity)
 - dash-case for css variables (SCSS)
 - dash-case html tags (HTML)
+- dash-case for directories and files 
+
 
