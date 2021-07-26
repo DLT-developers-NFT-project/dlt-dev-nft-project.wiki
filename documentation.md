@@ -1,0 +1,18 @@
+# Documentation Guidelines
+
+We are going to work with [typedoc](http://typedoc.org)
+
+## What needs to be in a good documentation?
+The rule of the golden middle does apply on documentation, as it does on many things. Extensive and super detailed documentation is a waste of time and energy, on the same hand no one can work with a super minimalistic documentation.
+
+We can divide documentation in pre-development-documentation, on-development-documentation and post-development-documentation. In our case we will focus on the on-development-documentation
+
+## Basic To-Do´s for Documentation
+
+
+
+- Naming conventions: use self-explainatory names for your functions and variables, so people can actually read your code
+- Functions: use typedoc comments on top of all your functions, to explain how they work
+- Components: use typedoc comments on top of all your components, to explain what they do
+- User Stories: Once you finished a user story, let your team have a look on it. See if they can read your code and have a look on the functions and components, they had difficulties with. If you have written something very complex, you can write a markdown file to explain it. If this applies to you code, go to the...
+
