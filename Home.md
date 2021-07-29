@@ -16,14 +16,9 @@ Be Nice!
 | ------ | ------------------------------------------ | ---- | ------ |
 | Lena   | [@GigaHierz](https://github.com/GigaHierz) | tbd  | Active |
 | Ainhoa | [@aohnia](https://github.com/aohnia)     | tbd  | Active |
-<<<<<<< HEAD
  |Irmak |  [@irmakyolcu] (https://github.com/irmakyolcu)| tbd  | Active |
-
-=======
 | Haimanot |[@Haimanot27](https://github.com/Haimanot27)| tbd | Active |
 | qerty  | qwerty                                     | tbd  | Active |
->>>>>>> 0133960c01a71e9ccb296eb27e56131923874391
-
 ### Teams
 
 #### Frontend
