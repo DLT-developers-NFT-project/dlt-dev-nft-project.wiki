@@ -13,10 +13,11 @@ Be Nice!
 ### Project Participants
 
 | Name   | Github Profile                             | Role | Status |
-| ----   | ------------------------------------------ | ---- | ------ |
+| ------ | ------------------------------------------ | ---- | ------ |
 | Lena   | [@GigaHierz](https://github.com/GigaHierz) | tbd  | Active |
 | Ainhoa | [@aohnia](https://github.com/aohnia)     | tbd  | Active |
 | Haimanot |[@Haimanot27](https://github.com/Haimanot27)| tbd | Active |
+| qerty  | qwerty                                     | tbd  | Active |
 
 ### Teams
 
