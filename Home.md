@@ -16,6 +16,7 @@ Be Nice!
 | ----   | ------------------------------------------ | ---- | ------ |
 | Lena   | [@GigaHierz](https://github.com/GigaHierz) | tbd  | Active |
 | Ainhoa | [@aohnia](https://github.com/aohnia)     | tbd  | Active |
+| Varsha | [@varshadproject](https://github.com/varshadproject)     | tbd  | Active |
 
 ### Teams
 
