@@ -28,6 +28,7 @@ Be Nice!
 |   PO (Product Owner)   | Ainhoa         | qwe    |
 | QA (Quality Assesment) | Irmak          | qwer   |
 |         UI/UX          | Haimanot       | qwertz |
+|         DevOps         | ????           | qwertz |
 |     Marketresearch     | Thanh          | qwertz |
 
 #### Frontend
