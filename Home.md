@@ -12,13 +12,23 @@ Be Nice!
 
 ### Project Participants
 
-| Name   | Github Profile                             | Role | Status |
-| ------ | ------------------------------------------ | ---- | ------ |
-| Lena   | [@GigaHierz](https://github.com/GigaHierz) | tbd  | Active |
-| Ainhoa | [@aohnia](https://github.com/aohnia)     | tbd  | Active |
-| Varsha | [@varshadproject](https://github.com/varshadproject)     | tbd  | Active |
+| Name   | Github Profile                                       | Role | Status |
+| ------ | ---------------------------------------------------- | ---- | ------ |
+| Lena   | [@GigaHierz](https://github.com/GigaHierz)           | tbd  | Active |
+| Ainhoa | [@aohnia](https://github.com/aohnia)                 | tbd  | Active |
+| Varsha | [@varshadproject](https://github.com/varshadproject) | tbd  | Active |
 
 ### Teams
+
+|          Role          | Lead           | Team   |
+| :--------------------: | -------------- | ------ |
+|           FE           | Lena           | qwert  |
+|           BE           | Varsha, Lena   | Khawla |
+|     SmartContract      | Khawla, Varsha | Lena   |
+|   PO (Product Owner)   | Ainhoa         | qwe    |
+| QA (Quality Assesment) | Irmak          | qwer   |
+|         UI/UX          | Haimanot       | qwertz |
+|     Marketresearch     | Thanh          | qwertz |
 
 #### Frontend
 
