@@ -30,7 +30,7 @@ Be Nice!
 |         UI/UX          | Haimanot          | Bianca             |
 |         DevOps         | ????              | qwertz             |
 |     Marketresearch     | Thanh             | Haimanot, Bianca B |
-|      Legal Advise      | Natalie Yerlikaya | Bianca             |
+|      Legal Advise      | Natalie Yerlikaya | Bianca K           |
 
 ### Workshops
 
