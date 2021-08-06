@@ -17,6 +17,7 @@ Be Nice!
 | Lena   | [@GigaHierz](https://github.com/GigaHierz)           | tbd  | Active |
 | Ainhoa | [@aohnia](https://github.com/aohnia)                 | tbd  | Active |
 | Varsha | [@varshadproject](https://github.com/varshadproject) | tbd  | Active |
+| Khawla | [@khawlahssn](https://github.com/khawlahssn) | tbd  | Active |
 
 ### Teams
 
@@ -29,7 +30,7 @@ Be Nice!
 | QA (Quality Assesment) | Irmak          | qwer   |
 |         UI/UX          | Haimanot       | qwertz |
 |         DevOps         | ????           | qwertz |
-|     Marketresearch     | Thanh          | qwertz |
+|     Market research     | Thanh          | qwertz |
 
 #### Frontend
 
