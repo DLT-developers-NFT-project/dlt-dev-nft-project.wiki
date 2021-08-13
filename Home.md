@@ -28,7 +28,7 @@ Be Nice!
 |     SmartContract      | Khawla, Varsha    | Everyone :)        |
 |   PO (Product Owner)   | Ainhoa            | qwe                |
 | QA (Quality Assesment) | Irmak             | Arca               |
-|         UI/UX          | Haimanot          | Bianca             |
+|         UI/UX          | Haimanot          | Bianca, Ainhoa     |
 |         DevOps         | ????              | qwertz             |
 |     Marketresearch     | Thanh             | Haimanot, Bianca B |
 |      Legal Advise      | Natalie Yerlikaya | Bianca K           |
