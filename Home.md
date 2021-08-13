@@ -17,19 +17,30 @@ Be Nice!
 | Lena   | [@GigaHierz](https://github.com/GigaHierz)           | tbd  | Active |
 | Ainhoa | [@aohnia](https://github.com/aohnia)                 | tbd  | Active |
 | Varsha | [@varshadproject](https://github.com/varshadproject) | tbd  | Active |
+| Khawla | [@khawlahssn](https://github.com/khawlahssn)         | tbd  | Active |
 
 ### Teams
 
-|          Role          | Lead           | Team   |
-| :--------------------: | -------------- | ------ |
-|           FE           | Lena           | qwert  |
-|           BE           | Varsha, Lena   | Khawla |
-|     SmartContract      | Khawla, Varsha | Lena   |
-|   PO (Product Owner)   | Ainhoa         | qwe    |
-| QA (Quality Assesment) | Irmak          | qwer   |
-|         UI/UX          | Haimanot       | qwertz |
-|         DevOps         | ????           | qwertz |
-|     Marketresearch     | Thanh          | qwertz |
+|          Role          | Lead              | Team               |
+| :--------------------: | ----------------- | ------------------ |
+|           FE           | Lena              | Haimanot, Bianca B |
+|           BE           | Varsha, Lena      | Khawla             |
+|     SmartContract      | Khawla, Varsha    | Everyone :)        |
+|   PO (Product Owner)   | Ainhoa            | qwe                |
+| QA (Quality Assesment) | Irmak             | Arca               |
+|         UI/UX          | Haimanot          | Bianca             |
+|         DevOps         | ????              | qwertz             |
+|     Marketresearch     | Thanh             | Haimanot, Bianca B |
+|      Legal Advise      | Natalie Yerlikaya | Bianca K           |
+
+### Workshops
+
+please add workshops you want hold, you think have a topic that would interest other people
+If you are looking for a Workshop you can also put it in with a `?` and someone else can put their name in there.
+
+|  Name  | Topic                  | Person |
+| :----: | ---------------------- | ------ |
+| Github | cherypicking, rebasing | Lena   |
 
 #### Frontend
 
